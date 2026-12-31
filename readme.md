@@ -130,7 +130,6 @@ indian-ecommerce-sales-analysis/
 ├── notebooks/ # Jupyter analysis notebook
 ├── scripts/ # Python analysis & visualization scripts
 ├── sql/ # SQL queries, views, procedures
-├── outputs/ # CSV insights, plots, PDF report
 ├── PowerBi/ # Power BI dashboard (.pbix)
 ├── README.md
 └── requirements.txt
